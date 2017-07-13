@@ -2,4 +2,4 @@ This page will be updated with any found issues. We will try to provide fixes wh
 
 ## Themes
 
-- Eaterstop Lite - issue: https://wordpress.org/support/topic/sidebars-missing-before-and-after-parameters/
+- Eaterstop Lite - issue/fix: https://wordpress.org/support/topic/sidebars-missing-before-and-after-parameters/
