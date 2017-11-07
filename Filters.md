@@ -6,6 +6,8 @@ Change the capability to access the CSS ID field.
 @return string
 ```
 
+***
+
 ### `widget_css_classes_class_input_capability`
 ```
 Change the capability to access the CSS Classes field.
@@ -13,6 +15,8 @@ Change the capability to access the CSS Classes field.
 @param  string
 @return string
 ```
+
+***
 
 ### `widget_css_classes_class_select_capability`
 ```
@@ -23,6 +27,8 @@ NOTE: If the user cannot access the predefined classes the regular input field i
 @return string
 ```
 
+***
+
 ### `widget_css_classes_id`
 ```
 Change the label for the CSS ID form field.
@@ -30,12 +36,16 @@ Change the label for the CSS ID form field.
 @return string
 ```
 
+***
+
 ### `widget_css_classes_class`
 ```
 Change the label for the CSS Classes form field.
 @param  string
 @return string
 ```
+
+***
 
 ### `widget_css_classes`
 ```
@@ -50,6 +60,8 @@ Can also be used for ordering etc.
 @return array
 ```
 
+***
+
 ### `widget_css_classes_custom`
 ```
 Modify the list of custom CSS classes.
@@ -63,12 +75,16 @@ Can also be used for ordering etc.
 @return array
 ```
 
+***
+
 ### `widget_css_classes_number`
 ```
 Change the widget-# CSS class
 @param  string
 @return string
 ```
+
+***
 
 ### `widget_css_classes_first`
 ```
@@ -77,12 +93,16 @@ Change the widget-first CSS class
 @return string
 ```
 
+***
+
 ### `widget_css_classes_last`
 ```
 Change the widget-last CSS class
 @param  string
 @return string
 ```
+
+***
 
 ### `widget_css_classes_even`
 ```
@@ -91,12 +111,16 @@ Change the widget-even CSS class
 @return string
 ```
 
+***
+
 ### `widget_css_classes_odd`
 ```
 Change the widget-odd CSS class
 @param  string
 @return string
 ```
+
+***
 
 ### `widget_css_classes_set_settings`
 ```
@@ -116,6 +140,8 @@ IMPORTANT: Do not change the variable types of the values! Type casting will be 
 }
 @return array
 ```
+
+***
 
 ### `widget_css_classes_default_settings`
 ```
